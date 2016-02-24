@@ -1,3 +1,3 @@
-Data Types recognition rules:
+The following are examples of applied rules:
 
-value: 001 is recognised as TEXT data type
+* value: 001 is recognised as TEXT data type
