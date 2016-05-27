@@ -13,15 +13,15 @@ In details, it analysis the json (specified paths) to infer the data type. In ad
 
 #### Bower
 
-You can install JSDataChecker using the last release available on the bower repository:
+You can install JSDataChecker using the last release available on the bower repository. Within a command line windows type the following instruction:
 
-    > bower install jsdatachecker
+    bower install jsdatachecker
 
 ### Include JavaScript file
 
 In order to use the library:
 
-    > <script type="text/javascript" src="bower_components/jsdatachecker/jsdatachecker.min.js"></script>
+    <script type="text/javascript" src="bower_components/jsdatachecker/jsdatachecker.min.js"></script>
 
 ### Example
 
