@@ -9,9 +9,7 @@ In details, it analysis the json (specified paths) to infer the data type. In ad
 
 ## Getting Started
 
-### Installation
-
-#### Bower
+#### Bower Installation
 
 You can install JSDataChecker using the last release available on the bower repository. Within a command line windows type the following instruction:
 
