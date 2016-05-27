@@ -10,6 +10,6 @@ JSDataChecker is a javascript library. It analyses JSON data to infer the data t
 
 ## Publications
 
-- D. Pirozzi, V. Scarano Support Citizens in visualizing Open Data, 20th International Conference on Information Visualisation, 19-22 July 2016
+- _D. Pirozzi, V. Scarano_, **_Support Citizens in visualizing Open Data_**, 20th International Conference on Information Visualisation, 19-22 July 2016
 
 
