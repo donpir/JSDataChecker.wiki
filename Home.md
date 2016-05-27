@@ -4,7 +4,10 @@ JSDataChecker is a javascript library. It analyses JSON data to infer the data t
 
 ## Example
 
-## Install
+
+## Getting Started
+
+### Installation
 
 #### Bower
 
@@ -12,7 +15,11 @@ You can install JSDataChecker using the last release available on the bower repo
 
     > bower install jsdatachecker
 
-## Getting Started
+### Include JavaScript file
+
+In order to use the library 
+
+### Example
 
 ## Publications
 
